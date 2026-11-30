@@ -1,11 +1,6 @@
-# SSH Fundamentals
+# SSH
 
 ```mermaid
-flowchart TD
-    A[TCP 22] --> B[Version]
-    B --> C[KEXINIT]
-    C --> D[KeyExchange]
-    D --> E[HostKeyVerify]
-    E --> F[Encrypted]
-    F --> G[UserAuth]
+flowchart LR
+    A --> B
 ```
