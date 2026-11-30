@@ -1,13 +1,12 @@
+# Lab Operations
 
-Lab Operations
-Daily
-bash
-systemctl status ssh vsftpd
+## Daily
+```bash
+systemctl status ssh
 df -h
-journalctl -u ssh --since today
-Weekly
-Review auth.log
+```
 
-Verify evidence manifest
-
-Update packages
+## Weekly
+- Review auth.log
+- Verify manifest
+- Update packages

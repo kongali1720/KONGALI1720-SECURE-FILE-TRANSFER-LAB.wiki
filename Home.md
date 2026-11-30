@@ -1,6 +1,6 @@
 # KONGALI1720 Secure File Transfer Lab
 
-Welcome to the **Secure File Transfer Lab** — a practical learning environment for secure file transfer, networking, authentication, encryption, integrity, threat modeling, and defensive security.
+Welcome.
 
 ## Learning Path
 - [Lab Overview](Lab-Overview)
@@ -25,25 +25,7 @@ Welcome to the **Secure File Transfer Lab** — a practical learning environment
 - [Glossary](Glossary)
 - [References](References)
 
-## Lab Principles
-- Use systems you own or have explicit permission to test.
-- Use synthetic data and isolated environments.
-- Never expose vulnerable training services to public networks.
-- Document every test and its results.
-- Verify integrity using cryptographic hashes.
-
-## Diagram
-
-```mermaid
-flowchart LR
-    A[Setup] --> B[Learn] --> C[Test] --> D[Assess] --> E[Harden] --> F[Document]
-w Introduction.md << 'EOF'
-
-Introduction
-
-
-
-
-
-
-All exercises must run in an isolated, authorized environment.
+## Principles
+- Authorized use only
+- Isolated environment
+- Verify integrity

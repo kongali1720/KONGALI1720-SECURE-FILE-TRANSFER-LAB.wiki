@@ -1,18 +1,11 @@
+# SSH Fundamentals
 
-SSH Fundamentals
-
-
-
-
-
-
-
-
-
-
-
-
-bash
-ssh user@host
-ssh-keygen -t ed25519
-ssh-copy-id user@host
+```mermaid
+flowchart TD
+    A[TCP 22] --> B[Version]
+    B --> C[KEXINIT]
+    C --> D[KeyExchange]
+    D --> E[HostKeyVerify]
+    E --> F[Encrypted]
+    F --> G[UserAuth]
+```

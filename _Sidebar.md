@@ -1,45 +1,24 @@
-KONGALI1720 Lab Wiki
+**KONGALI1720 Lab Wiki**
 
-Home
-
-Lab Overview
-
-Introduction
-
-FTP Fundamentals
-
-SFTP Fundamentals
-
-SSH Fundamentals
-
-Client-Server Architecture
-
-Authentication
-
-File Permissions
-
-Network Security
-
-TLS and Encryption
-
-MITM Threat Model
-
-Security Assessment
-
-Security Hardening
-
-Incident Response
-
-Integrity Verification
-
-Lab Operations
-
-Exercises
-
-Evidence and Reporting
-
-Troubleshooting
-
-Glossary
-
-References
+- [Home](Home)
+- [Lab Overview](Lab-Overview)
+- [Introduction](Introduction)
+- [FTP Fundamentals](FTP-Fundamentals)
+- [SFTP Fundamentals](SFTP-Fundamentals)
+- [SSH Fundamentals](SSH-Fundamentals)
+- [Client-Server Architecture](Client-Server-Architecture)
+- [Authentication](Authentication)
+- [File Permissions](File-Permissions)
+- [Network Security](Network-Security)
+- [TLS and Encryption](TLS-and-Encryption)
+- [MITM Threat Model](MITM-Threat-Model)
+- [Security Assessment](Security-Assessment)
+- [Security Hardening](Security-Hardening)
+- [Incident Response](Incident-Response)
+- [Integrity Verification](Integrity-Verification)
+- [Lab Operations](Lab-Operations)
+- [Exercises](Exercises)
+- [Evidence and Reporting](Evidence-and-Reporting)
+- [Troubleshooting](Troubleshooting)
+- [Glossary](Glossary)
+- [References](References)

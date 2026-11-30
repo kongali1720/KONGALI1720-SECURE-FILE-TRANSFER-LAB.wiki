@@ -1,15 +1,8 @@
+# Evidence and Reporting
 
-Evidence and Reporting
-
-
-
-
-
-
-evidence/logs/ — text
-
-evidence/screenshots/ — PNG
-
-evidence-manifest.csv — hashes
-
-reports/ — templates
+```mermaid
+flowchart LR
+    A[Run] --> B[Logs]
+    B --> C[Screenshots]
+    C --> D[Manifest]
+```

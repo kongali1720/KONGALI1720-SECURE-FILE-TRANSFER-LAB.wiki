@@ -1,3 +1,9 @@
+# TLS and Encryption
 
-TLS and Encryption
-Prefer SFTP. Use FTPS only when FTP is mandated.
+```mermaid
+sequenceDiagram
+    C->>S: ClientHello
+    S-->>C: Certificate
+    C->>S: KeyExchange
+    S-->>C: Finished
+```

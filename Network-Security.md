@@ -1,14 +1,8 @@
+# Network Security
 
-Network Security
-
-
-
-
-
-
-
-
-bash
-ss -tlnp
-nmap -sV -p 21,22 127.0.0.1
-ufw status verbose
+```mermaid
+flowchart TB
+    ATT[Attacker] -.blocked.-> FW[UFW]
+    FW -->|22| SSH[sshd]
+    FW -->|21| FTP[vsftpd]
+```

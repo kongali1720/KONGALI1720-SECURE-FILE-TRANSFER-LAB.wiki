@@ -1,3 +1,7 @@
+# SFTP Fundamentals
 
-SFTP Fundamentals
-Encrypted. Uses existing SSH auth.
+```mermaid
+flowchart LR
+    C[sftp] -->|TCP 22| S[sshd]
+    S --> Sub[sftp-server]
+```
