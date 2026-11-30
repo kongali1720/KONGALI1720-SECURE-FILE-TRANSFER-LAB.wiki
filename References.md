@@ -1,27 +1,11 @@
-# References
 
-Prefer primary, official documentation.
+References
+OpenSSH manual
 
-## OpenSSH
-https://www.openssh.com/
+NIST SP 800-53
 
-## OpenSSH Manual
-https://man.openbsd.org/ssh
-https://man.openbsd.org/sshd
+OWASP Testing Guide
 
-## Linux Documentation
-https://www.kernel.org/doc/
+CIS Benchmarks
 
-## NIST Cybersecurity
-https://www.nist.gov/cybersecurity
-
-## OWASP
-https://owasp.org/
-
-## RFC Editor
-https://www.rfc-editor.org/
-
-## Research Notes
-Add protocol-specific RFCs, official security advisories, and documentation consulted for each exercise.
-
-Always record source title, publisher, URL, and access date in research notes.
+RFC 959 (FTP), RFC 4253 (SSH)

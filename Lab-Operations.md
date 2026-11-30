@@ -1,22 +1,13 @@
-# Lab Operations
 
-## Before Starting
-- Confirm the correct project directory.
-- Review the exercise objectives.
-- Confirm the environment is isolated.
-- Use synthetic files.
-- Record the baseline.
+Lab Operations
+Daily
+bash
+systemctl status ssh vsftpd
+df -h
+journalctl -u ssh --since today
+Weekly
+Review auth.log
 
-## During Testing
-- Follow the exercise.
-- Record commands and observations.
-- Do not expand beyond authorized scope.
+Verify evidence manifest
 
-## After Testing
-- Stop test services.
-- Remove temporary test data.
-- Preserve required evidence.
-- Confirm no unexpected service remains active.
-
-## Project Utilities
-See the repository's scripts directory for tool checks, test-file generation, lab information, safety checks, and integrity testing.
+Update packages

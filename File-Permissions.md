@@ -1,23 +1,21 @@
-# File Permissions
 
-## Linux Permission Model
-Permissions apply to owner, group, and others.
+File Permissions
+text
+-rwxr-xr-- 1 user group size date file
 
-## Permission Types
-- Read
-- Write
-- Execute
 
-## Concepts
-- Ownership
-- Groups
-- chmod
-- chown
-- Least privilege
-- Directory permissions
 
-## Lab
-Inspect permissions on synthetic files and directories.
 
-## Exercise
-Explain why writable directories, private keys, and shared transfer folders require carefully controlled permissions.
+
+
+Value	Permission
+7	rwx
+6	rw-
+5	r-x
+4	r--
+0	---
+bash
+chmod 640 file.txt
+chown user:group file.txt
+umask 027
+ls -l
