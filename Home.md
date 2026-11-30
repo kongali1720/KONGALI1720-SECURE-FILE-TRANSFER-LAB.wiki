@@ -1,6 +1,6 @@
 # KONGALI1720 Secure File Transfer Lab
 
-Welcome.
+Welcome to the **Secure File Transfer Lab**.
 
 ## Learning Path
 - [Lab Overview](Lab-Overview)
@@ -25,7 +25,9 @@ Welcome.
 - [Glossary](Glossary)
 - [References](References)
 
-## Principles
-- Authorized use only
-- Isolated environment
-- Verify integrity
+## Lab Principles
+- Use systems you own or have explicit permission to test.
+- Use synthetic data and isolated environments.
+- Never expose vulnerable training services to public networks.
+- Document every test and its results.
+- Verify integrity using cryptographic hashes.
